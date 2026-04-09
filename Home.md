@@ -1,1 +1,1 @@
-- [ES와 RDB 관계](ES와RDB관계)
+- [ES와 RDB 관계](ElasticSearch와-RDB-관계)
