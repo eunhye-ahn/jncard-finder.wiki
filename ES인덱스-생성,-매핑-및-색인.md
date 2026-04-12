@@ -20,6 +20,8 @@ PUT /my_index
 ## 매핑이란?
 > ES가 문서를 색인할 때 이 필드는 어떤 타입이고, 어떤 analyzer로 분석할지를 정의해놓은 설계도
 
+※ 한번 타입이 매핑되면 변경할때 삭제하고 다시 데이터를 재주입 해야되므로 신중할 것
+
 ## 필드타입 선택 기준
 전문 검색 (형태소 분석)text
 정확 일치 필터, 정렬, 집계keyword
@@ -47,8 +49,5 @@ PUT /my_index
 → 역색인에서 토큰 키로 바로 조회 → 빠름
 
 
-# Analyzer 설계
-analyzer = char_filter → tokenizer → token_filter
-char_filter쪼개기 전 전처리HTML 태그 제거
-tokenizer실제로 쪼개는 것nori_tokenizerfilter쪼갠 후 후처리조사 제거, 소문자 변환
+
 
